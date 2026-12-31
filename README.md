@@ -84,15 +84,4 @@
 
 Built an AI-assisted tool for event catering product selection, integrating the VkusVill catalogue through MCP. Reduced the selection time from 60 minutes to 5 minutes.
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/sporty1351">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=sporty1351&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark" alt="GitHub statistics">
-  </a>
-  <a href="https://github.com/sporty1351?tab=repositories">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sporty1351&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" alt="Most used languages in public repositories">
-  </a>
-</p>
-
 <!-- Technology artwork: Skill Icons (https://github.com/tandpfun/skill-icons), Go Skill Icons (https://github.com/lelouchfr/skill-icons), Simple Icons. -->
