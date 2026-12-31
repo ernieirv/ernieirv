@@ -3,8 +3,8 @@
 
 ## About me
 
-- Studying software engineering at **School 21 (Sber)**, with a focus on Java backend development.
-- Experience with Java 21, Spring, Spring Boot, HTTP/REST, JSON, SQL and Gradle.
+- Studying software engineering at **School 21 (Sber)**.
+- I work with **Java, Spring and Spring Boot**, focusing on backend development and REST API integration.
 - Led teams of up to five developers in educational projects, coordinating tasks and architecture.
 
 ## Tech stack
